@@ -1,0 +1,7 @@
+#BlueJ class context
+comment0.target=Cupcake
+comment1.params=somPeido\ somColeta
+comment1.target=Cupcake(greenfoot.GreenfootSound,\ greenfoot.GreenfootSound)
+comment2.params=
+comment2.target=void\ act()
+numComments=3

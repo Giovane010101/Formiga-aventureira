@@ -1,0 +1,11 @@
+#BlueJ class context
+comment0.target=Score
+comment1.params=
+comment1.target=Score()
+comment2.params=pontosParaAdicionar
+comment2.target=void\ addPoints(int)
+comment3.params=
+comment3.target=int\ getPontos()
+comment4.params=
+comment4.target=void\ atualizarImagem()
+numComments=5

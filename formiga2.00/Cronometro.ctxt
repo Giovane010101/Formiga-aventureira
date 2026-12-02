@@ -1,0 +1,14 @@
+#BlueJ class context
+comment0.target=Cronometro
+comment0.text=\r\n\ Write\ a\ description\ of\ class\ Cronometro\ here.\r\n\ \r\n\ @author\ (your\ name)\ \r\n\ @version\ (a\ version\ number\ or\ a\ date)\r\n
+comment1.params=tempoInicial
+comment1.target=Cronometro(int)
+comment2.params=
+comment2.target=void\ diminuirTempo()
+comment3.params=
+comment3.target=int\ getTempoRestante()
+comment4.params=
+comment4.target=void\ atualizarImagem()
+comment5.params=segundos
+comment5.target=void\ aumentarTempo(int)
+numComments=6
